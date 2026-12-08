@@ -122,6 +122,7 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 - 🗄️ [Ramp MCP](https://github.com/ramp-public/ramp_mcp) *(official)* — Official Ramp MCP for spend and expense data. ⭐ 34 · [details](https://tradingaihub.com/tools/ramp-mcp/)
 - ✅ [Adyen MCP Server](https://github.com/Adyen/adyen-mcp) *(official)* — Official Adyen MCP server for payment links, checkout sessions, payments, refunds and merchant account management. ⭐ 27 · [details](https://tradingaihub.com/tools/adyen-mcp/)
 - 🟡 [Mercury MCP (official)](https://docs.mercury.com/docs/what-is-mercury-mcp) *(official)* — Mercury's hosted MCP server (beta): balances, transactions, cards and recipients; payment and transfer requests need approval in Mercury. · [details](https://tradingaihub.com/tools/mercury-mcp/)
+- [send21 MCP](https://github.com/send21io/mcp) - Remote MCP server that prepares crypto pay links and payment requests in BTC (on-chain and Lightning), USDC, USDT, EURC, SOL and ETH. An agent prepares the payment; a person approves, then signs and sends it from their own wallet. `official`
 
 ## Personal finance & budgeting
 
